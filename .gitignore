@@ -1,0 +1,16 @@
+# 依赖包（绝对不能传，太大了）
+node_modules/
+
+# 你的 API 密钥和私人配置（绝对不能传，不安全）
+.env
+.env.local
+.env.*.local
+
+# Next.js 编译后的临时文件
+.next/
+out/
+build/
+
+# 系统的隐藏文件
+.DS_Store
+Thumbs.db
